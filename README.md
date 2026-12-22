@@ -1,5 +1,3 @@
-My new username is _velnive_.
-
-✨ See my new profile here: ✨
-
-[github.com/velnive](https://github.com/velnive)
+<h3 align="center">
+✨ I've moved to <a href="https://github.com/velnive">github.com/velnive</a> ✨
+</h3>
